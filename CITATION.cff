@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Licences per volume are in manifest/volumes.tsv. Cite the printed works by volume and page, and this repository at the commit you used."
+title: "OCR 8: Philosophical Transactions of the Royal Society, 1665–1869"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: Clifford
+    given-names: Jim
+    affiliation: "HGIS Lab, University of Saskatchewan"
+repository-code: "https://github.com/jburnford/ocr_8"
+license: CC0-1.0
+keywords:
+  - OCR
+  - Philosophical Transactions
+  - Royal Society
+  - history of science
+  - JSTOR Early Journal Content
